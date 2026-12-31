@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terms of Use (EULA) — BlueRadar | SignalCraft Labs</title>
+  <style>
+:root {
+  --bg: #050a14;
+  --card: #0c1628;
+  --border: rgba(0, 245, 160, 0.22);
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #00f5a0;
+  --cyan: #00d9f5;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top center, rgba(0, 245, 160, 0.12), transparent 42%), var(--bg);
+  color: var(--text);
+  line-height: 1.72;
+  min-height: 100vh;
+}
+.wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+header {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  padding-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 28px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--cyan)); box-shadow: 0 0 12px rgba(0,245,160,0.65); }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 14px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+nav a:hover, nav a.active { color: var(--accent); }
+.lang-btn {
+  border: 1px solid var(--border); background: rgba(0,245,160,0.1); color: var(--accent);
+  border-radius: 999px; padding: 5px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.card {
+  background: linear-gradient(145deg, #0d192e, #08101f);
+  border: 1px solid var(--border); border-radius: 20px; padding: 28px 24px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+h1 { font-size: 28px; letter-spacing: -0.4px; margin-bottom: 6px; }
+.meta { color: var(--muted); font-size: 13.5px; margin-bottom: 22px; }
+h2 { font-size: 18px; color: var(--accent); margin: 24px 0 10px; }
+p, li { color: #cbd5e1; font-size: 15px; margin-bottom: 10px; }
+ul { padding-left: 20px; margin-bottom: 12px; }
+a { color: var(--cyan); }
+.pill {
+  display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
+  background: rgba(0,245,160,0.14); color: var(--accent); border: 1px solid var(--border); margin-bottom: 14px;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+.tile {
+  display: block; text-decoration: none; color: var(--text); padding: 18px; border-radius: 16px;
+  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1);
+}
+.tile:hover { border-color: var(--accent); }
+.tile strong { display: block; color: var(--accent); font-size: 16px; margin-bottom: 6px; }
+footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 13px; }
+[data-lang="zh"] { display: none; }
+body.zh [data-lang="en"] { display: none; }
+body.zh [data-lang="zh"] { display: block; }
+span[data-lang="zh"] { display: none; }
+body.zh span[data-lang="en"] { display: none; }
+body.zh span[data-lang="zh"] { display: inline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html"><span class="dot"></span><span>BlueRadar · SignalCraft Labs</span></a>
+      <nav>
+        <a href="./privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="./terms.html" class="active"><span data-lang="en">Terms (EULA)</span><span data-lang="zh">服务条款</span></a>
+        <a href="./account-deletion.html"><span data-lang="en">Data Deletion</span><span data-lang="zh">账号与数据删除</span></a>
+        <button class="lang-btn" onclick="toggleLang()"><span data-lang="en">中文</span><span data-lang="zh">English</span></button>
+      </nav>
+    </header>
+    <main class="card">
+<div class="pill">Effective Date: December 31, 2026</div>
+<div data-lang="en">
+  <h1>Terms of Use (EULA)</h1>
+  <p class="meta">Developer: <strong>SignalCraft Labs</strong> · App: <strong>BlueRadar: Bluetooth Finder</strong> · Contact: <a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+
+  <h2>1. Acceptance of Terms</h2>
+  <p>By downloading or using <strong>BlueRadar: Bluetooth Finder</strong> ("the App"), provided by <strong>SignalCraft Labs</strong>, you agree to these Terms of Use. If you do not agree, please discontinue use and uninstall the App.</p>
+
+  <h2>2. License Grant &amp; Acceptable Use</h2>
+  <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial device recovery on devices you own or control. You agree not to reverse-engineer, redistribute, or use the App for unauthorized surveillance or unlawful tracking of third parties.</p>
+
+  <h2>3. Auto-Renewable Subscriptions &amp; Lifetime Unlock</h2>
+  <ul>
+    <li><strong>Free Features</strong>: Nearby BLE scanning, category filters, distant neighbor-clutter folding, and 1 Auto-Guard pin are provided free of charge.</li>
+    <li><strong>BlueRadar Pro Plans</strong>: Optional paid plans include Weekly Emergency Pass ($3.99/week, no trial), Annual Pro + Auto-Guard ($19.99/year with a 3-day free trial where eligible), and Lifetime Unlock ($29.99 one-time payment). Local store pricing may vary by country and currency.</li>
+    <li><strong>Billing &amp; Renewal</strong>: Payment is charged to your Google Play or Apple ID account upon confirmation. Auto-renewable subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in your Google Play Subscriptions or Apple ID Account Settings.</li>
+    <li><strong>Refunds</strong>: All purchases are billed and managed by Google Play or Apple; refund requests are governed by the respective store's refund policy.</li>
+  </ul>
+
+  <h2>4. Technical Limitations &amp; Disclaimer</h2>
+  <p>BlueRadar estimates proximity using standard Bluetooth Low Energy radio signals (RSSI) and on-device motion sensors. Signal accuracy can be affected by walls, metal objects, furniture, battery depletion, or sealed charging cases (earbuds inside a closed charging case typically power off their Bluetooth transmitter). The App is provided "AS IS" without guarantee of recovering every lost item.</p>
+
+  <h2>5. Limitation of Liability</h2>
+  <p>To the maximum extent permitted by applicable law, SignalCraft Labs shall not be liable for indirect, incidental, or consequential damages arising from lost hardware or inability to locate a device.</p>
+
+  <h2>6. Contact</h2>
+  <p>Questions about these Terms or billing? Contact <a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a>.</p>
+</div>
+
+<div data-lang="zh">
+  <h1>服务条款与最终用户许可协议 (Terms / EULA)</h1>
+  <p class="meta">开发者：<strong>SignalCraft Labs</strong> · 应用：<strong>BlueRadar: Bluetooth Finder</strong> · 联系邮箱：<a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+
+  <h2>一、条款接受</h2>
+  <p>下载或使用由 <strong>SignalCraft Labs</strong> 提供的 <strong>BlueRadar: Bluetooth Finder</strong>（以下简称“本应用”），即表示您同意遵守本服务条款。如您不同意，请停止使用并卸载本应用。</p>
+
+  <h2>二、使用许可与合规要求</h2>
+  <p>我们授予您有限的、非独占的、不可转让的个人非商业使用许可，用于寻找您本人拥有或合法管理的蓝牙设备。您承诺不对本应用进行逆向工程，也不得将其用于未经授权的第三方监控或非法追踪。</p>
+
+  <h2>三、订阅方案、试用与买断规则</h2>
+  <ul>
+    <li><strong>免费功能</strong>：实时蓝牙附近设备扫描、分类过滤、邻居杂波折叠及 1 个 Auto-Guard 防丢守护位永久免费提供。</li>
+    <li><strong>BlueRadar Pro 付费方案</strong>：可选周度应急寻回卡（$3.99/周，无试用）、年度 Pro + Auto-Guard（$19.99/年，符合条件享 3 天免费试用）及终身买断解锁（$29.99 一次性买断）。实际结算金额以 Google Play / App Store 当地货币标价为准。</li>
+    <li><strong>自动续费与取消</strong>：确认购买后由您的 Google Play 或 Apple ID 账户扣款。自动续订方案除非在当前周期结束前至少 24 小时在商店订阅管理中取消，否则将自动续期。</li>
+    <li><strong>退款规则</strong>：所有交易由 Google Play 或苹果官方代收管理，退款申请适用对应应用商店的官方退款政策。</li>
+  </ul>
+
+  <h2>四、蓝牙物理特性与免责声明</h2>
+  <p>本应用基于标准低功耗蓝牙信号强度（RSSI）与手机方向传感器估算相对距离与方位。实际定位效果会受墙体遮挡、金属干扰、设备电量耗尽或封闭充电盒（耳机完全合盖在盒内时通常会关闭蓝牙广播）等物理条件影响。本应用按“现状”提供，不保证 100% 找回每一件丢失物品。</p>
+
+  <h2>五、责任限制</h2>
+  <p>在适用法律允许的最大范围内，SignalCraft Labs 不对因设备遗失、损坏或未能找回而产生的任何间接或附带损失承担赔偿责任。</p>
+
+  <h2>六、联系我们</h2>
+  <p>如对本条款或订阅有任何疑问，请联系：<a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a>。</p>
+</div>
+</main>
+    <footer>
+      <p>© 2026 SignalCraft Labs · BlueRadar: Bluetooth Finder · Support: <a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+    </footer>
+  </div>
+  
+<script>
+(function() {
+  var saved = localStorage.getItem('br_lang');
+  var isZh = saved ? saved === 'zh' : (navigator.language || '').toLowerCase().startsWith('zh');
+  if (isZh) document.body.classList.add('zh');
+  window.toggleLang = function() {
+    document.body.classList.toggle('zh');
+    localStorage.setItem('br_lang', document.body.classList.contains('zh') ? 'zh' : 'en');
+  };
+})();
+</script>
+
+</body>
+</html>
