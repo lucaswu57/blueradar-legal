@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Legal & Compliance Center — BlueRadar | SignalCraft Labs</title>
+  <style>
+:root {
+  --bg: #050a14;
+  --card: #0c1628;
+  --border: rgba(0, 245, 160, 0.22);
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #00f5a0;
+  --cyan: #00d9f5;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top center, rgba(0, 245, 160, 0.12), transparent 42%), var(--bg);
+  color: var(--text);
+  line-height: 1.72;
+  min-height: 100vh;
+}
+.wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+header {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  padding-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 28px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--cyan)); box-shadow: 0 0 12px rgba(0,245,160,0.65); }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 14px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+nav a:hover, nav a.active { color: var(--accent); }
+.lang-btn {
+  border: 1px solid var(--border); background: rgba(0,245,160,0.1); color: var(--accent);
+  border-radius: 999px; padding: 5px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.card {
+  background: linear-gradient(145deg, #0d192e, #08101f);
+  border: 1px solid var(--border); border-radius: 20px; padding: 28px 24px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+h1 { font-size: 28px; letter-spacing: -0.4px; margin-bottom: 6px; }
+.meta { color: var(--muted); font-size: 13.5px; margin-bottom: 22px; }
+h2 { font-size: 18px; color: var(--accent); margin: 24px 0 10px; }
+p, li { color: #cbd5e1; font-size: 15px; margin-bottom: 10px; }
+ul { padding-left: 20px; margin-bottom: 12px; }
+a { color: var(--cyan); }
+.pill {
+  display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
+  background: rgba(0,245,160,0.14); color: var(--accent); border: 1px solid var(--border); margin-bottom: 14px;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+.tile {
+  display: block; text-decoration: none; color: var(--text); padding: 18px; border-radius: 16px;
+  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1);
+}
+.tile:hover { border-color: var(--accent); }
+.tile strong { display: block; color: var(--accent); font-size: 16px; margin-bottom: 6px; }
+footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 13px; }
+[data-lang="zh"] { display: none; }
+body.zh [data-lang="en"] { display: none; }
+body.zh [data-lang="zh"] { display: block; }
+span[data-lang="zh"] { display: none; }
+body.zh span[data-lang="en"] { display: none; }
+body.zh span[data-lang="zh"] { display: inline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html"><span class="dot"></span><span>BlueRadar · SignalCraft Labs</span></a>
+      <nav>
+        <a href="./privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="./terms.html"><span data-lang="en">Terms (EULA)</span><span data-lang="zh">服务条款</span></a>
+        <a href="./account-deletion.html"><span data-lang="en">Data Deletion</span><span data-lang="zh">账号与数据删除</span></a>
+        <button class="lang-btn" onclick="toggleLang()"><span data-lang="en">中文</span><span data-lang="zh">English</span></button>
+      </nav>
+    </header>
+    <main class="card">
+<div class="pill">SignalCraft Labs · Official Compliance Portal</div>
+<div data-lang="en">
+  <h1>BlueRadar: Bluetooth Finder</h1>
+  <p class="meta">Published by SignalCraft Labs · Contact: <a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+  <p>Welcome to the official legal, privacy, and support portal for <strong>BlueRadar: Bluetooth Finder</strong> (Android &amp; iOS). BlueRadar processes nearby Bluetooth Low Energy (BLE) signal strength and device orientation 100% locally on your device with zero GPS tracking.</p>
+  <div class="grid">
+    <a class="tile" href="./privacy.html"><strong>Privacy Policy</strong>Learn how BlueRadar protects your Bluetooth, sensor, and billing privacy.</a>
+    <a class="tile" href="./terms.html"><strong>Terms of Use (EULA)</strong>Subscription terms, 3-day free trial, lifetime unlock, and fair use rules.</a>
+    <a class="tile" href="./account-deletion.html"><strong>Account &amp; Data Deletion</strong>Instructions to erase local Auto-Guard pins or linked cloud records.</a>
+  </div>
+</div>
+<div data-lang="zh">
+  <h1>BlueRadar：蓝牙耳机与设备寻物雷达</h1>
+  <p class="meta">开发者：SignalCraft Labs · 客服邮箱：<a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+  <p>欢迎访问 <strong>BlueRadar</strong> 官方合规与隐私中心。BlueRadar 的蓝牙低功耗（BLE）信号扫描、卡尔曼距离滤波及陀螺仪方向感应均在您的手机本地完成，不采集 GPS 精准定位，也不向任何第三方出售个人数据。</p>
+  <div class="grid">
+    <a class="tile" href="./privacy.html"><strong>隐私政策 (Privacy Policy)</strong>查看蓝牙权限、陀螺仪传感器、本地存储与内购数据保护说明。</a>
+    <a class="tile" href="./terms.html"><strong>服务条款 (Terms / EULA)</strong>查看周卡、年卡（含 3 天试用）、终身买断订阅规则与免责声明。</a>
+    <a class="tile" href="./account-deletion.html"><strong>账号与数据删除说明</strong>查看一键清除本地防丢钉记录或申请删除云端备份数据的流程。</a>
+  </div>
+</div>
+</main>
+    <footer>
+      <p>© 2026 SignalCraft Labs · BlueRadar: Bluetooth Finder · Support: <a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+    </footer>
+  </div>
+  
+<script>
+(function() {
+  var saved = localStorage.getItem('br_lang');
+  var isZh = saved ? saved === 'zh' : (navigator.language || '').toLowerCase().startsWith('zh');
+  if (isZh) document.body.classList.add('zh');
+  window.toggleLang = function() {
+    document.body.classList.toggle('zh');
+    localStorage.setItem('br_lang', document.body.classList.contains('zh') ? 'zh' : 'en');
+  };
+})();
+</script>
+
+</body>
+</html>
