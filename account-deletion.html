@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Account & Data Deletion — BlueRadar | SignalCraft Labs</title>
+  <style>
+:root {
+  --bg: #050a14;
+  --card: #0c1628;
+  --border: rgba(0, 245, 160, 0.22);
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #00f5a0;
+  --cyan: #00d9f5;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top center, rgba(0, 245, 160, 0.12), transparent 42%), var(--bg);
+  color: var(--text);
+  line-height: 1.72;
+  min-height: 100vh;
+}
+.wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+header {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  padding-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 28px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--cyan)); box-shadow: 0 0 12px rgba(0,245,160,0.65); }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 14px; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
+nav a:hover, nav a.active { color: var(--accent); }
+.lang-btn {
+  border: 1px solid var(--border); background: rgba(0,245,160,0.1); color: var(--accent);
+  border-radius: 999px; padding: 5px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.card {
+  background: linear-gradient(145deg, #0d192e, #08101f);
+  border: 1px solid var(--border); border-radius: 20px; padding: 28px 24px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+h1 { font-size: 28px; letter-spacing: -0.4px; margin-bottom: 6px; }
+.meta { color: var(--muted); font-size: 13.5px; margin-bottom: 22px; }
+h2 { font-size: 18px; color: var(--accent); margin: 24px 0 10px; }
+p, li { color: #cbd5e1; font-size: 15px; margin-bottom: 10px; }
+ul { padding-left: 20px; margin-bottom: 12px; }
+a { color: var(--cyan); }
+.pill {
+  display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
+  background: rgba(0,245,160,0.14); color: var(--accent); border: 1px solid var(--border); margin-bottom: 14px;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+.tile {
+  display: block; text-decoration: none; color: var(--text); padding: 18px; border-radius: 16px;
+  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1);
+}
+.tile:hover { border-color: var(--accent); }
+.tile strong { display: block; color: var(--accent); font-size: 16px; margin-bottom: 6px; }
+footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 13px; }
+[data-lang="zh"] { display: none; }
+body.zh [data-lang="en"] { display: none; }
+body.zh [data-lang="zh"] { display: block; }
+span[data-lang="zh"] { display: none; }
+body.zh span[data-lang="en"] { display: none; }
+body.zh span[data-lang="zh"] { display: inline; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html"><span class="dot"></span><span>BlueRadar · SignalCraft Labs</span></a>
+      <nav>
+        <a href="./privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="./terms.html"><span data-lang="en">Terms (EULA)</span><span data-lang="zh">服务条款</span></a>
+        <a href="./account-deletion.html" class="active"><span data-lang="en">Data Deletion</span><span data-lang="zh">账号与数据删除</span></a>
+        <button class="lang-btn" onclick="toggleLang()"><span data-lang="en">中文</span><span data-lang="zh">English</span></button>
+      </nav>
+    </header>
+    <main class="card">
+<div class="pill">Google Play &amp; Apple Compliance · Data Deletion</div>
+<div data-lang="en">
+  <h1>Account &amp; Data Deletion</h1>
+  <p class="meta">Developer: <strong>SignalCraft Labs</strong> · App: <strong>BlueRadar: Bluetooth Finder</strong> · Support: <a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+
+  <h2>1. Instant Local Data Erasure (Anonymous / Offline Users)</h2>
+  <p>By default, BlueRadar operates 100% locally without creating a cloud account. To immediately erase all locally stored Auto-Guard pins, room notes, and app preferences:</p>
+  <ul>
+    <li>Remove individual pins directly in <strong>My Gear → Trash Icon</strong>; or</li>
+    <li>Clear App Storage in Android/iOS Settings or uninstall <strong>BlueRadar</strong>.</li>
+  </ul>
+
+  <h2>2. Delete Linked Cloud Account &amp; Synced Records</h2>
+  <p>If you previously linked an Apple or Google account for optional cloud backup, email <a href="mailto:WchihaQee@gmail.com?subject=BlueRadar%20Account%20Deletion%20Request">WchihaQee@gmail.com</a> with the subject <code>BlueRadar Account Deletion Request</code> and include the <strong>UID</strong> shown in <em>Settings → Cloud Backup &amp; Identity</em> (or your linked email address).</p>
+  <ul>
+    <li><strong>Data permanently deleted</strong>: Linked account profile, UID mapping, and any cloud-synced Auto-Guard device pins.</li>
+    <li><strong>Retention period</strong>: Deletion is completed within <strong>7 business days</strong> and confirmed by email.</li>
+    <li><strong>Subscriptions</strong>: Deleting your BlueRadar account does not automatically cancel active Google Play or Apple App Store subscriptions — please cancel directly in your store's subscription settings.</li>
+  </ul>
+</div>
+
+<div data-lang="zh">
+  <h1>账号与数据删除说明 (Account &amp; Data Deletion)</h1>
+  <p class="meta">开发者：<strong>SignalCraft Labs</strong> · 应用：<strong>BlueRadar: Bluetooth Finder</strong> · 客服邮箱：<a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+
+  <h2>一、本地匿名用户即时清除全部数据</h2>
+  <p>BlueRadar 默认无需注册，100% 在手机本地运行。您可随时通过以下方式立即清空全部本地记录：</p>
+  <ul>
+    <li>在应用内打开 <strong>我的设备 → 点击卡片右侧删除图标</strong> 移除单条防丢记录；或</li>
+    <li>在手机系统设置中清除应用存储，或直接卸载 <strong>BlueRadar</strong>，所有本地数据将立即彻底删除。</li>
+  </ul>
+
+  <h2>二、删除已绑定的云端备份账号与同步数据</h2>
+  <p>若您曾在「设置 → 云端备份与账号绑定」中主动关联了 Apple 或 Google 账号，请发送邮件至 <a href="mailto:WchihaQee@gmail.com?subject=BlueRadar%20Account%20Deletion%20Request">WchihaQee@gmail.com</a>，邮件标题写明 <code>BlueRadar Account Deletion Request</code>，并在正文中附上设置页显示的 <strong>UID</strong>（或关联邮箱）：</p>
+  <ul>
+    <li><strong>删除范围</strong>：关联账号档案、UID 映射及全部云端同步的 Auto-Guard 防丢记录将被永久清除。</li>
+    <li><strong>处理时效</strong>：我们将在收到请求后的 <strong>7 个工作日内</strong>完成删除并邮件回复确认。</li>
+    <li><strong>订阅提示</strong>：删除应用账号不会自动取消 Google Play 或 Apple App Store 中的有效订阅，请在对应商店的订阅管理中取消续费。</li>
+  </ul>
+</div>
+</main>
+    <footer>
+      <p>© 2026 SignalCraft Labs · BlueRadar: Bluetooth Finder · Support: <a href="mailto:WchihaQee@gmail.com">WchihaQee@gmail.com</a></p>
+    </footer>
+  </div>
+  
+<script>
+(function() {
+  var saved = localStorage.getItem('br_lang');
+  var isZh = saved ? saved === 'zh' : (navigator.language || '').toLowerCase().startsWith('zh');
+  if (isZh) document.body.classList.add('zh');
+  window.toggleLang = function() {
+    document.body.classList.toggle('zh');
+    localStorage.setItem('br_lang', document.body.classList.contains('zh') ? 'zh' : 'en');
+  };
+})();
+</script>
+
+</body>
+</html>
